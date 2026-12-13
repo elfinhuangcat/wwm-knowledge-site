@@ -19,7 +19,7 @@ window.WWM_MESSAGES = {
     markCompleted: name => `Mark ${name} complete`, monthly: 'Monthly', guild: 'Guild activity', details: 'Toggle details',
     guide: 'How to complete', notes: 'Notes', none: 'None', loadError: 'Limited-time events could not load. Refresh to try again.',
     empty: 'No activities match the current filters.', lessThanDay: 'Less than 1 day', remainingDays: days => `${days} days left`,
-    priorities: { 高: 'High', 中: 'Medium', 低: 'Low' },
+    priorities: { 高: 'High', 中: 'Medium', 低: 'Low', 极低: 'Very low' },
     timeLevels: { 极低: 'Very short', 低: 'Short', 中: 'Medium', 高: 'Long', '不定，通常久': 'Varies (usually long)' },
     progress: { Limited: 'Limited-time progress', Daily: 'Today’s progress', Recurring: 'Weekly / monthly progress' },
     beijingTime: (hour, minute) => `Beijing time ${hour}:${minute}`,

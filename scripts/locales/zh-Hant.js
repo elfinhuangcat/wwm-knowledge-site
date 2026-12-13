@@ -14,6 +14,7 @@ window.WWM_MESSAGES = {
     'fire-oil-farming': '單人世界采集火油方法', 'mohist-blueprint': '墨山道快速刷建造和圖紙', 'trading-guide': '市買小攻略'
   },
   checklist: {
+    priorities: { 极低: '極低' },
     timeLevels: { 极低: '極低', '不定，通常久': '不定，通常久' },
     locale: 'zh-TW', completed: '完成', activity: '活動', category: '類別', priority: '優先級', rewards: '主要獎勵 / 目標', rewardLabel: '獎勵', time: '用時', deadline: '截止日期',
     sortCompletion: '按完成狀態排序', sortCategory: '按活動類別排序', sortPriority: '按優先級排序', sortTime: '按用時排序',

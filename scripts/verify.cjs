@@ -72,7 +72,7 @@ const activities = JSON.parse(read('data/activities.json'));
 const records = Array.isArray(activities) ? activities : activities.activities;
 assert.ok(Array.isArray(records), 'Expected activity records');
 const browserActivities = JSON.parse(JSON.stringify(context.window.WWM_ACTIVITIES));
-assert.deepEqual(browserActivities.map(a => a.translations), records.map(a => a.translations));
+assert.deepEqual(browserActivities, records);
 const limited = JSON.parse(read('data/limited-events.json'));
 vm.runInContext(read('data/limited-events.js'), context);
 assert.deepEqual(JSON.parse(JSON.stringify(context.window.WWM_LIMITED_EVENTS)), limited);

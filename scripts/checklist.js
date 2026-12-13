@@ -21,7 +21,7 @@ const limitedEvents = (limitedSource?.events || []).map(record => ({
 const requestedPeriod = new URLSearchParams(location.search).get('period');
 const initialPeriod = ['Limited', 'Daily', 'Recurring'].includes(requestedPeriod) ? requestedPeriod : 'Daily';
 const state={period:initialPeriod,goal:'role',priority:'all',search:'',hide:false,sort:'default',direction:1};
-const RANK={高:3,中:2,低:1}, TIME_RANK={'极低':1,'低':2,'中':3,'高':4,'不定，通常久':5};
+const RANK={高:3,中:2,低:1,极低:0}, TIME_RANK={'极低':1,'低':2,'中':3,'高':4,'不定，通常久':5};
 const bjParts=(d=new Date())=>Object.fromEntries(new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Shanghai',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).formatToParts(d).filter(x=>x.type!=='literal').map(x=>[x.type,x.value]));
 function effectiveDate(hour=5){const p=bjParts();return new Date(Date.UTC(+p.year,+p.month-1,+p.day,+p.hour-hour))}
 function resetKey(period,hour=5){const d=effectiveDate(hour);if(period==='Daily')return d.toISOString().slice(0,10);if(period==='Monthly')return d.toISOString().slice(0,7);const since=(d.getUTCDay()-1+7)%7;return new Date(d.getTime()-since*864e5).toISOString().slice(0,10)}
@@ -57,8 +57,10 @@ function escapeHtml(s){return String(s).replace(/[&<>\"]/g,c=>({'&':'&amp;','<':
 function nameHtml(a){const n=escapeHtml(a.name);return a.link?`<a href="${escapeHtml(window.WWM_SITE.resolveLink(a.link))}">${n}</a>`:n}
 function guideHtml(value) {
   return value.split(/(https:\/\/[^\s,，、）)<>]+)/g).map((part, index) => {
-    const text = escapeHtml(part);
-    return index % 2 ? `<a href="${text}">${text}</a>` : text;
+    if (index % 2 === 0) return escapeHtml(part);
+    const url = part.replace(/[.!?，。！？]+$/, '');
+    const text = escapeHtml(url);
+    return `<a href="${text}">${text}</a>${escapeHtml(part.slice(url.length))}`;
   }).join('');
 }
 function timeHtml(a){const level=timeLevel(a),l=escapeHtml(ui.timeLevels?.[level]||level),n=escapeHtml(a.timeNote ?? a.time.slice(level.length));return `<span class="time-level">${l}</span>${n?` <span class="time-note">${n}</span>`:''}`}

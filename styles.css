@@ -66,9 +66,35 @@
 /* Limited-event source tags */
 .activity-list.limited .activity-category{width:max-content;padding:3px 8px;border:1px solid #c8d9d3;border-radius:999px;background:var(--jade-soft);color:var(--jade);font-size:12px;font-weight:700}
 
+.language-control { position: relative; display: inline-flex; }
+.language-globe {
+  position: absolute;
+  inset-inline-start: 7px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 14px;
+  height: 14px;
+  border: 1.5px solid currentColor;
+  border-radius: 50%;
+  color: var(--jade);
+  pointer-events: none;
+}
+.language-globe::before,
+.language-globe::after { content: ""; position: absolute; }
+.language-globe::before {
+  inset: 0 2px;
+  border-inline: 1px solid currentColor;
+  border-radius: 50%;
+}
+.language-globe::after {
+  inset-inline: 0;
+  top: 50%;
+  border-block-start: 1px solid currentColor;
+}
 .header-tools select {
   min-height: 34px;
   padding: 4px;
+  padding-inline-start: 25px;
   border: 1px solid var(--line);
   border-radius: 6px;
   background: var(--surface);

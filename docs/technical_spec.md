@@ -54,9 +54,10 @@ Each following section describe main feature's specification.
   - 优先级 
     - This 优先级 is the value of selected goal. For exmaple, if the user chose the goal "角色养成", this value should come from "角色养成优先级".
     - By default should be displayed as descending order:
-      - 高
-      - 中
-      - 低
+      - 高 (High)
+      - 中 (Medium)
+      - 低 (Low)
+      - 极低 (Very low)
   - 单次花费时间
     - By default should be sorted into ascending order:
       - 极低

@@ -37,7 +37,10 @@
     ).join('')}</nav>
     <div class="header-tools">
       <a href="${pageUrl('changelog')}"${currentId === 'changelog' ? ' class="active" aria-current="page"' : ''}>${escapeHtml(messages.changeLog)}</a>
-      <select id="site-language" aria-label="${escapeHtml(messages.languageLabel)}">${languageOptions}</select>
+      <span class="language-control">
+        <span class="language-globe" aria-hidden="true"></span>
+        <select id="site-language" aria-label="${escapeHtml(messages.languageLabel)}">${languageOptions}</select>
+      </span>
     </div>
     <button class="menu-toggle" aria-expanded="false" aria-controls="main-nav">${escapeHtml(messages.menu)}</button>`;
   header.querySelector('#site-language').addEventListener('change', event => {
