@@ -13,7 +13,7 @@
   <script defer src="../../scripts/site.js?v=20261213-language-globe"></script>
   <script defer src="../../data/activities.js?v=20261213-priority"></script>
   <script defer src="../../data/limited-events.js?v=20261213"></script>
-  <script defer src="../../scripts/checklist.js?v=20261213-priority"></script>
+  <script defer src="../../scripts/checklist.js?v=20261213-limited-default"></script>
 </head>
 <body data-page="checklist">
   <header class="site-header"><a class="brand" href="../zh-Hans/checklist.html">燕云行笺 · 日课周修</a></header>
@@ -36,11 +36,11 @@
       </div>
 
       <div class="period-tabs" role="tablist" aria-label="活动频度">
-        <button role="tab" aria-selected="false" data-period="Limited">限时活动 <span id="limited-count"></span></button>
-        <button role="tab" aria-selected="true" data-period="Daily">每日 <span id="daily-count"></span></button>
+        <button role="tab" aria-selected="true" data-period="Limited">限时活动 <span id="limited-count"></span></button>
+        <button role="tab" aria-selected="false" data-period="Daily">每日 <span id="daily-count"></span></button>
         <button role="tab" aria-selected="false" data-period="Recurring">每周 / 每月 <span id="recurring-count"></span></button>
       </div>
-      <div class="progress-row"><div><strong id="progress-label">今日进度</strong><span id="progress-text"></span></div><div class="progress-track" aria-hidden="true"><i id="progress-bar"></i></div></div>
+      <div class="progress-row"><div><strong id="progress-label">限时活动进度</strong><span id="progress-text"></span></div><div class="progress-track" aria-hidden="true"><i id="progress-bar"></i></div></div>
       <div id="activity-list" class="activity-list" aria-live="polite"></div>
       <p id="empty-state" class="empty" hidden>没有符合当前筛选条件的活动。</p>
     </section>

@@ -19,7 +19,7 @@ const limitedEvents = (limitedSource?.events || []).map(record => ({
   period: 'Limited'
 }));
 const requestedPeriod = new URLSearchParams(location.search).get('period');
-const initialPeriod = ['Limited', 'Daily', 'Recurring'].includes(requestedPeriod) ? requestedPeriod : 'Daily';
+const initialPeriod = ['Limited', 'Daily', 'Recurring'].includes(requestedPeriod) ? requestedPeriod : 'Limited';
 const state={period:initialPeriod,goal:'role',priority:'all',search:'',hide:false,sort:'default',direction:1};
 const RANK={高:3,中:2,低:1,极低:0}, TIME_RANK={'极低':1,'低':2,'中':3,'高':4,'不定，通常久':5};
 const bjParts=(d=new Date())=>Object.fromEntries(new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Shanghai',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).formatToParts(d).filter(x=>x.type!=='literal').map(x=>[x.type,x.value]));
