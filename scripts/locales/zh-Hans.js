@@ -17,6 +17,7 @@ window.WWM_MESSAGES = {
     locale: 'zh-CN', completed: '完成', activity: '活动', category: '类别', priority: '优先级', rewards: '主要奖励 / 目标', rewardLabel: '奖励', time: '用时', deadline: '截止日期',
     sortCompletion: '按完成状态排序', sortCategory: '按活动类别排序', sortPriority: '按优先级排序', sortTime: '按用时排序',
     markCompleted: name => `标记${name}完成`, monthly: '每月', guild: '百业活跃', details: '展开详情',
+    detailsColumn: '详细说明', expandAllDetails: '展开所有可见说明', collapseAllDetails: '收起所有可见说明',
     guide: '做法 / 攻略', notes: '备注', none: '暂无', loading: '正在载入限时活动…',
     loadError: '限时活动载入失败，请刷新页面重试。', empty: '没有符合当前筛选条件的活动。',
     lessThanDay: '不足 1 天', remainingDays: days => `剩余 ${days} 天`,

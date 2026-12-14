@@ -19,6 +19,7 @@ window.WWM_MESSAGES = {
     locale: 'zh-TW', completed: '完成', activity: '活動', category: '類別', priority: '優先級', rewards: '主要獎勵 / 目標', rewardLabel: '獎勵', time: '用時', deadline: '截止日期',
     sortCompletion: '按完成狀態排序', sortCategory: '按活動類別排序', sortPriority: '按優先級排序', sortTime: '按用時排序',
     markCompleted: name => `標記${name}完成`, monthly: '每月', guild: '百業活躍', details: '展開詳情',
+    detailsColumn: '詳細說明', expandAllDetails: '展開所有可見說明', collapseAllDetails: '收合所有可見說明',
     guide: '做法 / 攻略', notes: '備注', none: '暫無', loading: '正在載入限時活動…',
     loadError: '限時活動載入失敗，請刷新頁面重試。', empty: '沒有符合當前篩選條件的活動。',
     lessThanDay: '不足 1 天', remainingDays: days => `剩余 ${days} 天`,

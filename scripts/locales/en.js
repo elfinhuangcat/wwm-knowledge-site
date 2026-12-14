@@ -17,6 +17,7 @@ window.WWM_MESSAGES = {
     locale: 'en', completed: 'Done', activity: 'Activity', category: 'Category', priority: 'Priority', rewards: 'Rewards / Goals', rewardLabel: 'Rewards', time: 'Time', deadline: 'Deadline',
     sortCompletion: 'Sort by completion', sortCategory: 'Sort by category', sortPriority: 'Sort by priority', sortTime: 'Sort by time',
     markCompleted: name => `Mark ${name} complete`, monthly: 'Monthly', guild: 'Guild activity', details: 'Toggle details',
+    detailsColumn: 'Details', expandAllDetails: 'Expand all visible details', collapseAllDetails: 'Collapse all visible details',
     guide: 'How to complete', notes: 'Notes', none: 'None', loadError: 'Limited-time events could not load. Refresh to try again.',
     empty: 'No activities match the current filters.', lessThanDay: 'Less than 1 day', remainingDays: days => `${days} days left`,
     priorities: { 高: 'High', 中: 'Medium', 低: 'Low', 极低: 'Very low' },

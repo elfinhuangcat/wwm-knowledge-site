@@ -152,7 +152,7 @@
     },
     "guild": true,
     "time": "中（10min）",
-    "rewards": "千奇珏",
+    "rewards": "宝铢，千奇珏",
     "guide": "每周挂25min派对就好（约3天）",
     "notes": "",
     "link": "guild/activity-guide.html",
@@ -160,17 +160,87 @@
       "zh-Hant": {
         "name": "百業派對",
         "category": "百業活動",
-        "rewards": "千奇玨",
+        "rewards": "寶銖，千奇玨",
         "guide": "每週掛25min派對就好（約3天）",
         "notes": ""
       },
       "en": {
         "name": "Guild Party",
         "category": "Guild activities",
-        "rewards": "Wonder Jade",
+        "rewards": "Treasure Tokens, Wonder Jade",
         "guide": "Spend 25 minutes AFK at the party per week, usually over about three days.",
         "notes": "",
         "timeNote": "(10 min)"
+      }
+    }
+  },
+  {
+    "id": "a48",
+    "period": "Weekly",
+    "name": "百业发财树浇水",
+    "category": "百业活动",
+    "time": "极低（< 1min)",
+    "rewards": "宝铢，银百叶，千奇珏",
+    "guide": "每周一次，去百业驻地，找到发财树，浇水（“灌金枝”）",
+    "notes": "",
+    "priority": {
+      "role": "低",
+      "pve": "低",
+      "pvp": "低",
+      "cosmetic": "中"
+    },
+    "guild": true,
+    "link": "guild/activity-guide.html",
+    "translations": {
+      "zh-Hant": {
+        "name": "百業發財樹澆水",
+        "category": "百業活動",
+        "rewards": "寶銖，銀百葉，千奇玨",
+        "guide": "每週一次，前往百業駐地，找到發財樹並澆水（「灌金枝」）。",
+        "notes": ""
+      },
+      "en": {
+        "name": "Water the Guild Fortune Tree",
+        "category": "Guild activities",
+        "rewards": "Treasure Tokens, Silver Leaf, Wonder Jade",
+        "guide": "Once a week, water the Fortune Tree in your guild base.",
+        "notes": "",
+        "timeNote": "(< 1 min)"
+      }
+    }
+  },
+  {
+    "id": "a49",
+    "period": "Weekly",
+    "name": "获取营生劳绩",
+    "category": "快速周常",
+    "time": "低（5min以内）",
+    "rewards": "营生劳绩",
+    "guide": "获取营生劳绩，可以兑换营生商店里面的字帖和营生手记。可以在单人世界青州地图找话术NPC进行话术PK获得经验，或者找另外一位玩家在“江湖行->休闲合作->闲趣->华山论剑\"快速4胜4负即可刷满每周营生劳绩。每周上限可以获取2000营生劳绩。",
+    "notes": "",
+    "priority": {
+      "role": "中",
+      "pve": "中",
+      "pvp": "中",
+      "cosmetic": "极低"
+    },
+    "guild": false,
+    "link": "",
+    "translations": {
+      "zh-Hant": {
+        "name": "獲取營生勞績",
+        "category": "快速週常",
+        "rewards": "營生勞績",
+        "guide": "營生勞績可在營生商店兌換字帖和營生手記。可前往單人世界的青州，與話術 NPC 對戰，或找另一位玩家在「江湖行 → 休閒合作 → 閒趣 → 華山論劍」遊玩。各取得 4 勝 4 負即可刷滿。每週上限可獲取 2,000 營生勞績。",
+        "notes": ""
+      },
+      "en": {
+        "name": "Earn Profession Merit",
+        "category": "Quick weekly",
+        "rewards": "Profession Merit",
+        "guide": "Earn up to 2,000 Profession Merit per week to buy Scripts and Career Notebooks at the Profession Shop. Challenge Gift of Gab Debate NPCs in Qingzhou, or play War of Words with a friend. Each player needs four wins and four losses to reach the weekly cap. Find War of Words under Wandering Paths → Casual Co-op → Leisure.",
+        "notes": "",
+        "timeNote": "(within 5 min)"
       }
     }
   },
@@ -502,7 +572,7 @@
     },
     "guild": false,
     "time": "低（5min以内）",
-    "rewards": "必买：心法箱子，武学书，金丝钱袋，装备，金装，转律石，金妙音石，叠音材料，营生手记升文士做符帖",
+    "rewards": "必买：心法箱子，武学书，金丝钱袋，装备，金装，转律石，金妙音石，叠音材料，营生手记升文士做字帖",
     "guide": "请看商店必买攻略",
     "notes": "",
     "link": "wiki/develop/stores-must-buy.html",
@@ -510,14 +580,14 @@
       "zh-Hant": {
         "name": "賽季商店",
         "category": "商店掃貨",
-        "rewards": "必買：心法箱子，武學書，金絲錢袋，裝備，金裝，轉律石，金妙音石，疊音材料，營生手記升文士做符帖",
+        "rewards": "必買：心法箱子，武學書，金絲錢袋，裝備，金裝，轉律石，金妙音石，疊音材料，營生手記升文士做字帖",
         "guide": "請看商店必買攻略",
         "notes": ""
       },
       "en": {
         "name": "Season Shop",
         "category": "Shopping",
-        "rewards": "Must-buy items: Inner Way Note: Chests, Martial Art books, Golden Silk Coin Bags, Gear, Legendary Gear, Retuning Stones, Legendary Melodic Stones, Howling Ore, and Career Notebooks to level up Scholar and make talismans.",
+        "rewards": "Must-buy items: Inner Way Note: Chests, Martial Art books, Golden Silk Coin Bags, Gear, Legendary Gear, Retuning Stones, Legendary Melodic Stones, Howling Ore, and Career Notebooks to level up Scholar and make Scripts.",
         "guide": "See Weekly Shop Priorities.",
         "notes": "",
         "timeNote": "(within 5 min)"
@@ -660,6 +730,41 @@
         "rewards": "Guild Surprise Giftbox (redeem once per week with Treasure Tokens at the Red Gold Boutique and once at the Silver Leaf Shop), and Resonating Melody",
         "guide": "See Weekly Shop Priorities.",
         "notes": "You need to join a guild and earn Treasure Tokens through guild activities.",
+        "timeNote": "(< 1 min)"
+      }
+    }
+  },
+  {
+    "id": "a50",
+    "period": "Weekly",
+    "name": "营生商店",
+    "category": "商店扫货",
+    "time": "极低（< 1min)",
+    "rewards": "字帖，营生手记",
+    "guide": "请看商店必买攻略",
+    "notes": "",
+    "priority": {
+      "role": "中",
+      "pve": "中",
+      "pvp": "中",
+      "cosmetic": "极低"
+    },
+    "guild": false,
+    "link": "wiki/develop/stores-must-buy.html",
+    "translations": {
+      "zh-Hant": {
+        "name": "營生商店",
+        "category": "商店掃貨",
+        "rewards": "字帖，營生手記",
+        "guide": "請看商店必買攻略。",
+        "notes": ""
+      },
+      "en": {
+        "name": "Profession Shop",
+        "category": "Shopping",
+        "rewards": "Scripts, Career Notebooks",
+        "guide": "See Weekly Shop Priorities.",
+        "notes": "",
         "timeNote": "(< 1 min)"
       }
     }
@@ -1342,7 +1447,7 @@
     },
     "guild": true,
     "time": "极低（< 1min)",
-    "rewards": "千奇珏，宝铢，通宝",
+    "rewards": "千奇珏，宝铢，银百叶，通宝",
     "guide": "",
     "notes": "",
     "link": "guild/activity-guide.html",
@@ -1350,14 +1455,14 @@
       "zh-Hant": {
         "name": "百業貨運",
         "category": "百業活動",
-        "rewards": "千奇玨，寶銖，通寶",
+        "rewards": "千奇玨，寶銖，銀百葉，通寶",
         "guide": "",
         "notes": ""
       },
       "en": {
         "name": "Guild Transporter",
         "category": "Guild activities",
-        "rewards": "Wonder Jade, Treasure Tokens, and Coin",
+        "rewards": "Wonder Jade, Treasure Tokens, Silver Leaf, Coin",
         "guide": "",
         "notes": "",
         "timeNote": "(< 1 min)"
@@ -1377,7 +1482,7 @@
     },
     "guild": true,
     "time": "高（20min)",
-    "rewards": "千奇珏，宝铢，通宝",
+    "rewards": "千奇珏，宝铢，银百叶，通宝",
     "guide": "可以参加派对顺便做完",
     "notes": "",
     "link": "guild/activity-guide.html",
@@ -1385,14 +1490,14 @@
       "zh-Hant": {
         "name": "駐地停留",
         "category": "百業活動",
-        "rewards": "千奇玨，寶銖，通寶",
+        "rewards": "千奇玨，寶銖，銀百葉，通寶",
         "guide": "可以參加派對順便做完",
         "notes": ""
       },
       "en": {
         "name": "Guild Carefree Moments",
         "category": "Guild activities",
-        "rewards": "Wonder Jade, Treasure Tokens, and Coin",
+        "rewards": "Wonder Jade, Treasure Tokens, Silver Leaf, Coin",
         "guide": "Attend the Guild Party to complete this at the same time.",
         "notes": "",
         "timeNote": "(20 min)"
@@ -1412,7 +1517,7 @@
     },
     "guild": true,
     "time": "低（5min以内）",
-    "rewards": "千奇珏，宝铢",
+    "rewards": "千奇珏，宝铢，银百叶",
     "guide": "可以派对的时候和伙伴正经双修，5min能完成",
     "notes": "",
     "link": "guild/activity-guide.html",
@@ -1420,14 +1525,14 @@
       "zh-Hant": {
         "name": "同遊閑趣",
         "category": "百業活動",
-        "rewards": "千奇玨，寶銖",
+        "rewards": "千奇玨，寶銖，銀百葉",
         "guide": "可以派對的時候和夥伴正經雙修，5min能完成",
         "notes": ""
       },
       "en": {
         "name": "Wandering Paths – Leisure Mode",
         "category": "Guild activities",
-        "rewards": "Wonder Jade and Treasure Tokens",
+        "rewards": "Wonder Jade, Treasure Tokens, Silver Leaf",
         "guide": "Try Dual Cultivation with a partner during the Guild Party. It takes about five minutes.",
         "notes": "",
         "timeNote": "(within 5 min)"
@@ -1447,7 +1552,7 @@
     },
     "guild": true,
     "time": "低（5min以内）",
-    "rewards": "千奇珏，宝铢",
+    "rewards": "千奇珏，宝铢，银百叶",
     "guide": "观战一次就好",
     "notes": "",
     "link": "guild/activity-guide.html",
@@ -1455,14 +1560,14 @@
       "zh-Hant": {
         "name": "一決高下",
         "category": "百業活動",
-        "rewards": "千奇玨，寶銖",
+        "rewards": "千奇玨，寶銖，銀百葉",
         "guide": "觀戰一次就好",
         "notes": ""
       },
       "en": {
         "name": "Guild Arena",
         "category": "Guild activities",
-        "rewards": "Wonder Jade and Treasure Tokens",
+        "rewards": "Wonder Jade, Treasure Tokens, Silver Leaf",
         "guide": "Spectate one match.",
         "notes": "",
         "timeNote": "(within 5 min)"
@@ -1482,7 +1587,7 @@
     },
     "guild": true,
     "time": "低（5min以内）",
-    "rewards": "千奇珏，宝铢",
+    "rewards": "千奇珏，宝铢，银百叶",
     "guide": "观战一次就好",
     "notes": "",
     "link": "guild/activity-guide.html",
@@ -1490,14 +1595,14 @@
       "zh-Hant": {
         "name": "破軍殺將",
         "category": "百業活動",
-        "rewards": "千奇玨，寶銖",
+        "rewards": "千奇玨，寶銖，銀百葉",
         "guide": "觀戰一次就好",
         "notes": ""
       },
       "en": {
         "name": "Showdown",
         "category": "Guild activities",
-        "rewards": "Wonder Jade and Treasure Tokens",
+        "rewards": "Wonder Jade, Treasure Tokens, Silver Leaf",
         "guide": "Spectate one match.",
         "notes": "",
         "timeNote": "(within 5 min)"
@@ -1517,7 +1622,7 @@
     },
     "guild": true,
     "time": "高（20min)",
-    "rewards": "千奇珏，宝铢",
+    "rewards": "千奇珏，宝铢，银百叶",
     "guide": "实实在在联机20分钟，虽然可以挂着",
     "notes": "",
     "link": "guild/activity-guide.html",
@@ -1525,14 +1630,14 @@
       "zh-Hant": {
         "name": "聯機探索",
         "category": "百業活動",
-        "rewards": "千奇玨，寶銖",
+        "rewards": "千奇玨，寶銖，銀百葉",
         "guide": "實實在在聯機20分鐘，雖然可以掛著",
         "notes": ""
       },
       "en": {
         "name": "Co-op Exploration",
         "category": "Guild activities",
-        "rewards": "Wonder Jade and Treasure Tokens",
+        "rewards": "Wonder Jade, Treasure Tokens, Silver Leaf",
         "guide": "Spend 20 minutes in co-op. You can stay AFK.",
         "notes": "",
         "timeNote": "(20 min)"
